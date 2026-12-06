@@ -1,53 +1,83 @@
 # Second Opinion — Independent Review
 
-**Source:** Fresh Claude chat (incognito, outside the writer/reviewer threads) — independent of both.
-**Files given:** `goal.md`, `bank-summary.md`, `figures.csv`, policy.
-**Prompt:** "You are a second reviewer, independent of the AI that wrote and graded this. Read goal.md and bank-summary.md. List anything that is wrong, unclear, missing or not supported by figures.csv or the policy. For each point, quote the line, say what is wrong and how sure you are. Don't rewrite the summary."
+**Source:** **ChatGPT** (independent of the Claude writer and reviewer threads)
+**Files given:** `goal.md`, `bank-summary.md`, `figures.csv`, `credit-and-collections-policy.md`
+*(Note: `customers.csv` was not attached — see Finding 3.)*
+**Prompt used:**
+> You are a second reviewer, independent of the AI that wrote and graded this. Read goal.md and bank-summary.md. List anything that is wrong, unclear, missing or not supported by figures.csv or the policy. For each point, quote the line, say what is wrong and how sure you are. Don't rewrite the summary.
+
+**Reviewer verdict (as received):** "I would not approve this summary for the bank yet" — overdue classification materially misleading; policy description incomplete; headline clarity needs work. Core arithmetic **passes** (all band totals, Harbourline balance, percentages independently recalculated and reconciled).
 
 ---
 
-## Points raised
+## Findings and disposition
 
-### Point 1
-**Line:** "Total open (excluding disputed) 35,794.19"
-**Issue:** The label "excluding disputed" next to a total that then adds the disputed line back could confuse a hurried reader — is 35,794.19 the headline or 36,878.25?
-**Surety:** Medium — clarity, not factual.
-**Disposition:** **checked, not a problem** — the next line explicitly reconciles to 36,878.25, and the headline already states 36,878.25. Bank officer sees the final number first.
+### Finding 1 — Disputed invoice excluded from the overdue total
+**Quoted:** "17,765.64 is overdue (past due date)" / "Overdue total (1–90 days): 17,765.64."
+**Issue:** INV-4199 (1,084.06) is 33 days past due. Policy Appendix B defines overdue as "past the due date and not fully paid." §6.2 stops *reminders*, not the overdue status. Reported overdue 17,765.64; including disputed = 18,849.70.
+**Surety:** Very high.
+**Disposition:** **accepted (as clarification).** The step-02 figures convention bands disputed separately (answer key: overdue 1–90 = 17,765.64, disputed on its own line) — that convention stays for internal reporting. But for a **bank** reader, the summary must say the overdue figure *excludes* disputed and show total past-due including disputed. **Applied:** headline and overdue line now state the exclusion explicitly; added "total past due including disputed: 18,849.70."
 
-### Point 2
-**Line:** "about 28% of all receivables" *(Round 1 text; already fixed in Round 2)*
-**Issue:** Approximation where exact figure is available.
+### Finding 2 — Credit-hold rule incomplete
+**Quoted:** "past the 60-day threshold at which policy section 4.1 places an account on hold"
+**Issue:** §4.1 has **two** triggers: (1) any invoice >60 days overdue, **or** (2) balance >10% over credit limit. Summary only cites trigger 1. Also omits §4.3 approval process (Credit Controller proposes → Finance Manager approves → Owner told same day if limit >10,000).
+**Surety:** Very high.
+**Disposition:** **accepted.** Both triggers and the propose→approve chain added to the policy section.
+
+### Finding 3 — Harbourline credit limit not independently supported
+**Quoted:** "Their credit limit is 25,000… Credit limits: copperleaf/customers.csv."
+**Issue:** customers.csv was not attached to the ChatGPT review, so 25,000 could not be verified there.
+**Surety:** Very high that the file was missing from the upload — not that the figure is wrong.
+**Disposition:** **checked, not a problem.** I verified independently in my own fact-check (`fact-check.md` F12): `customers.csv` C001 `credit_limit = 25000`. The summary's Sources line already names customers.csv. No figure change. (Lesson for next time: attach customers.csv to the second-opinion upload.)
+
+### Finding 4 — Triggered hold vs approved hold not distinguished
+**Quoted:** "past the 60-day threshold at which policy section 4.1 places an account on hold"
+**Issue:** CSV shows invoice status, not hold-approval status. Summary implies the hold is in force; §4.3 says it must be proposed and approved. Cannot establish from sources whether Harbourline is formally on hold.
 **Surety:** High.
-**Disposition:** **accepted** — Round 2 replaced with exact 27.7% / 40.8%.
+**Disposition:** **accepted.** Rephrased: the threshold **triggers a hold proposal** (Credit Controller proposes, Finance Manager approves), not an automatic hold.
 
-### Point 3
-**Line:** "Four of their invoices are overdue, the oldest by 72 days"
-**Issue:** Is "four" correct? figures.csv should show Harbourline's overdue invoice count.
-**Surety:** High — verifiable.
-**Disposition:** **accepted → verified → CORRECTION MADE.** Checked figures.csv: Harbourline has INV-4141 (72d), INV-4161 (58d), INV-4193 (38d), INV-4207 (29d), INV-4238 (5d) = **five** overdue (days_overdue > 0), not four. The draft said "four"; corrected to **five** in the final summary. (Four was the count at ≥7 days for the reminder list; "overdue" means any days past due.)
+### Finding 5 — Headline does not say overdue excludes disputed
+**Quoted:** "Customers owe 36,878.25 in total; 17,765.64 of that is overdue."
+**Issue:** Total includes disputed; overdue figure excludes it; headline doesn't say so. Overlaps Finding 1 but is a separate communication problem.
+**Surety:** Very high.
+**Disposition:** **accepted.** Headline now reads: "…17,765.64 of that is overdue (past due date, **excluding the disputed invoice** — see below)."
 
-### Point 4
-**Line:** "One disputed invoice of 1,084.06 is held out of the overdue bands pending resolution."
-**Issue:** Does the policy say reminders stop, or that it's held out of *bands*? Bands are a reporting choice; §6.2 says reminders stop. Is "held out of the overdue bands" supported?
-**Surety:** Medium.
-**Disposition:** **checked, not a problem** — §6.2 ("Reminders stop for a disputed invoice") supports treating it separately; the summary's policy section correctly cites §6.2 for reminders. The bands treatment is consistent with figures.csv, which puts INV-4199 in its own "Disputed" band. Both true.
+### Extra point (policy §6.2 distinction)
+**Issue raised in policy table:** §6.2 stops reminders only for the *disputed invoice*; other invoices on the same account are still chased. Summary doesn't say this.
+**Disposition:** **accepted (one clause).** Added to the policy section: disputed invoice stops reminders; other invoices on that account continue.
 
-### Point 5
-**Line:** "no new credit orders until cleared or a payment plan is agreed"
-**Issue:** Policy §4.4 says only the Finance Manager may lift a hold, and only when the cause in 4.1 is cleared **or** a written payment plan has been agreed. Summary says "cleared or a payment plan is agreed" — omits "written" and "Finance Manager".
-**Surety:** High — policy wording.
-**Disposition:** **accepted** — tighten to match §4.4 exactly: "written payment plan" and note Finance Manager lifts it. *(Applied below.)*
+---
+
+## Arithmetic verification (from ChatGPT, independently recalculated)
+
+| Item | Summary | ChatGPT check | Match |
+| --- | --- | --- | --- |
+| Total open incl. disputed | 36,878.25 | 36,878.25 | ✓ |
+| Open excl. disputed | 35,794.19 | 35,794.19 | ✓ |
+| Not yet due | 18,028.55 | 18,028.55 | ✓ |
+| 1–30 | 12,441.91 | 12,441.91 | ✓ |
+| 31–60 | 3,908.97 | 3,908.97 | ✓ |
+| 61–90 | 1,414.76 | 1,414.76 | ✓ |
+| Over 90 | 0.00 | 0.00 | ✓ |
+| Disputed | 1,084.06 | 1,084.06 | ✓ |
+| Harbourline balance | 10,211.79 | 10,211.79 | ✓ |
+| 27.7% of receivables | 27.7% | correct | ✓ |
+| 40.8% of 25,000 limit | 40.8% | correct (conditional on limit) | ✓ |
+
+**All policy citations verified correct** (§§5.1, 5.3, 6.2, 4.4) except hold rule flagged incomplete (Finding 2).
 
 ---
 
 ## Changes applied after second opinion
 
-**Only Point 5 accepted as a wording fix (Points 2 and 3 already resolved/verified):**
+| # | Change | Where |
+| --- | --- | --- |
+| 1 | Headline: overdue figure explicitly excludes disputed; add total past due incl. disputed 18,849.70 | Headline + Balances section |
+| 2 | §4.1 both hold triggers (>60 days **or** >10% over limit) + §4.3 propose→approve→Owner-told chain | Policy section |
+| 3 | "Places on hold" → "triggers a hold proposal (CC proposes, FM approves)" | Largest exposure line |
+| 4 | §6.2: disputed invoice stops reminders; other invoices on same account still chased | Policy section |
+| 5 | Sources: confirm customers.csv verified for limit (already named) | Sources (unchanged text; verified in fact-check) |
 
-Original (largest exposure):
-> …no new credit orders until cleared or a payment plan is agreed.
+**No source figure changed.** Findings 1/2/4/5 were clarity/completeness; Finding 3 was an upload gap, verified separately.
 
-Revised:
-> …no new credit orders until the cause is cleared or a **written** payment plan is agreed; only the Finance Manager may lift the hold (section 4.4).
-
-No figure changed. Sources line unchanged.
+**Note:** A grade or approval from any AI is an opinion; the human fact-check (`fact-check.md`) remains the gate before Rosa signs.

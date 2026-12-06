@@ -24,6 +24,7 @@
 | F13 | 40.8% of limit | 10,211.79 ÷ 25,000 | Calculator → 40.85% → **40.8%** | ✓ |
 | F14 | Five overdue invoices (Harbourline) | figures.csv, days_overdue > 0 | INV-4141, 4161, 4193, 4207, 4238 = **5** (first draft said 4 — **caught and fixed**) | ✓ |
 | F15 | Oldest 72 days | INV-4141 days_overdue | figures.csv → **72** | ✓ |
+| F16 | Total past due incl. disputed **18,849.70** | 17,765.64 + 1,084.06 | Calculator → **18,849.70** (added after ChatGPT Finding 1/5) | ✓ |
 
 ---
 
@@ -35,8 +36,10 @@
 | P2 | 21 days: second reminder + statement, Credit Controller | §5.1 | 21 / Second reminder, with a statement / Credit Controller | ✓ |
 | P3 | 35 days: phone call, Credit Controller | §5.1 | 35 / Phone call / Credit Controller | ✓ |
 | P4 | 45 days: final notice, signed by Finance Manager | §5.1 + §11 | 45 / Final notice / Finance Manager; §11: "Final notice (45 days)… Sign and send" | ✓ |
-| P5 | 60 days: account on hold, no new credit orders | §4.1 + §5.1 | §4.1: hold when invoice >60 days overdue; §5.1: 60 / Account placed on hold | ✓ |
+| P5 | 60 days: hold threshold reached | §4.1 + §5.1 | §4.1 has **two** triggers: any invoice >60 days overdue, **or** balance >10% over credit limit; §5.1: 60 / Account placed on hold | ✓ (summary now states both triggers — added after ChatGPT Finding 2) |
 | P6 | Hold until cause cleared or written payment plan; Finance Manager lifts | §4.4 | "Only the Finance Manager may lift a hold, and only when the cause in 4.1 has been cleared or a written payment plan has been agreed." | ✓ |
+| P6b | Hold proposal chain: CC proposes, FM approves, Owner told same day if limit >10,000 | §4.3 | Section 4.3 approval process — **added to summary after ChatGPT Finding 2** | ✓ |
+| P6c | Disputed invoice stops reminders; other invoices on same account still chased | §6.2 | §6.2 scope: reminders stop for the disputed invoice only — **added after ChatGPT extra point** | ✓ |
 | P7 | Reminders never sent automatically; person sends | §5.3 | "No reminder may be sent by any tool automatically. A person reads and sends every customer message." | ✓ |
 | P8 | Disputed invoices stop reminders until settled | §6.2 | "Reminders stop for a disputed invoice until the dispute is settled." | ✓ |
 
@@ -58,4 +61,4 @@
 
 ---
 
-**Checked by Quratulain-bilal, 2026-12-06. Only now could Rosa sign.**
+**Checked by Quratulain-bilal, 2026-12-06 (re-checked after ChatGPT second opinion: F16, P6b, P6c added; F14 was the human-only catch). Only now could Rosa sign.**

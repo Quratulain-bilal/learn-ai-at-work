@@ -57,3 +57,11 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 2 | 2 | 2 | 1 | 9/15 |
 | 2 | 2 | 3 | 3 | 2 | 2 | 12/15 |
+
+---
+
+## Second opinion (after stop) — ChatGPT
+
+Stop condition met at Round 2, so **no Round 3**. Instead the required independent second opinion was run in **ChatGPT** (separate app, saw only goal.md + bank-summary.md + figures.csv + policy — not these grades). Full findings and disposition: `chatgpt-review.md`.
+
+ChatGPT did not grade against the criteria; it found **4 clarity/completeness problems** (disputed vs overdue headline, both §4.1 hold triggers, "places on hold" → proposal/approval, §6.2 same-account rule) and **verified all arithmetic independently**. All four accepted and applied to `bank-summary.md`; **no source figure changed**. Human fact-check re-run after: F16, P6b, P6c added.
