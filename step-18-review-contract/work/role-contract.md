@@ -27,8 +27,8 @@ Tools:               Read repo files; run code for counts/totals; write files un
 ## What bounds it
 Authority:   Observe ledger/policy: observe. Totals/lists: execute (in files only). Hold/credit-note/write-off analysis: recommend. Customer emails/reminders: draft. Applying payments, refunds, bank-detail changes, placing/lifting holds, sending anything to a customer or outside Copperleaf: **never** (§5.3, §8, §9, §11).
 Escalation:  Any send, hold, refund, bank change, write-off, credit note above the worker's draft, or a figure it cannot source → Ben (Credit Controller) then Rosa. Fraud-pattern emails (§9.4) → Rosa same day.
-Evaluations: Weekly reminder run: (1) every row stage = §5.1 mark inside week window; (2) no Disputed/Paid; (3) open amounts = figures.csv; (4) day 45/60 person-only; (5) listed total = recount; (6) zero sends. Known-answer set steps 9–13 (C001 count=5, hold=60/10%, limits total, remittance add-up). Full review contract step 18.
-Change log:  2026-12-07 — approved by Rosa (pending) — Draft 4: weekly run brief, from step 17.
+Evaluations: Weekly reminder run: (1) every row stage = §5.1 mark inside week window; (2) no Disputed/Paid; (3) open amounts = figures.csv; (4) day 45/60 person-only; (5) listed total = recount; (6) zero sends. **Review contract (step 18):** `work/review-contract.md` agreed before each run — what must be checked / evidence / success tests (incl. no reminder for paid, credited or disputed) / stop conditions; four checks in order recompute → trace → match → compare; verdicts ready to use | requires revision | requires human correction. Research citations: confirmed only after the page is opened; Rosa relies on confirmed claims only. Known-answer set steps 9–13 (C001 count=5, hold=60/10%, limits total, remittance add-up).
+Change log:  2026-12-07 — approved by Rosa (pending) — Draft 4: weekly run brief, from step 17. 2026-12-07 — approved by Rosa (pending) — Draft 5: review contract, from step 18.
 
 ## How it runs and is reached
 Channels:      Claude project threads (finance team); results as files in the fork. Future: team channel only after who-may-give-work is settled (2.3).
