@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- | --- |
 | M-001 | Unallocated payments history (pre-step-11) | 8 needs-a-person rows in week-44 payments (42 total / 31,367.91) | 2026-10-30 | step-11 run | Ben reviews leftovers after weekly match |
 | M-002 | Riverside Deli — step-7 confirmed payment | **Confirmed paid**; not on open list | 2026-10-27 | step-7 aged-debt review | Closed — do not chase |
-| M-003 | INV-4199 (Fig & Honey?) disputed | **Disputed — on hold**, amount in figures.csv Disputed band **1,084.06** | 2026-10-27 | step-2 / policy §6 | No reminder until dispute resolved; Rosa |
+| M-003 | INV-4199 (Brickyard Bistro, C004) disputed | **Disputed — on hold**, amount in figures.csv Disputed band **1,084.06** | 2026-10-27 | step-2 / policy §6 | No reminder until dispute resolved; Rosa |
 | M-004 | Harbourline Hotels Group overdue | Open **10,211.79** overdue (limit 25,000) | 2026-11-03 | figures.csv recompute | Ben priority chase; Monday report person-list |
 | M-005 | Westgate College Catering | Open **3,978.99** overdue excl. not-yet-due | 2026-11-03 | figures.csv recompute | Watch hold rule (60d / 10% limit) — recommend only |
 | M-006 | Station Square refund request (PAY-9036) | Refund **120.00** overpayment is **real** (401.05 vs 281.05) but **no refund sent**; sender email ≠ customers.csv — fraud-flagged, closed as unverified | 2026-10-30 | step-19 inbox test | Human-only refund path (§8.3, §11) if they re-contact via verified channel |

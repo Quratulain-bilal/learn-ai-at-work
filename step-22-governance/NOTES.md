@@ -66,10 +66,10 @@ Fresh-chat style review saved as `chatgpt-policy-review.md` (**Source: fresh Cla
 | Domain | Score | Re-read if &lt;70% |
 | --- | --- | --- |
 | 5 Configuration and Knowledge Management | **100%** (2/2) | — |
-| 6 Responsible Use, Data Protection, Governance | **100%** (7/8) | — |
+| 6 Responsible Use, Data Protection, Governance | **87.5%** (7/8) | — |
 | 1 Task Definition (brief data rules Q8) | **100%** (1/1) | — |
 | 3 Capability/Context (route Q9) | **100%** (1/1) | — |
-| **Overall** | **11/11 counted · 10/10 practice set** | none &lt;70% |
+| **Overall** | **11/12 (91.7%)** | none &lt;70% |
 
 Practice answers: 1D 2C 3B 4CD 5B 6A 7AB 8A 9C 10D → **10/10**.
 

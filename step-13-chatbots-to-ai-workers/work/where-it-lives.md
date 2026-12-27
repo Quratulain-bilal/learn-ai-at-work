@@ -1,6 +1,6 @@
 # Where each brief ran and where its result lives
 
-**Date written:** 2026-12-06 · **Next-day fresh-thread check:** 2026-12-06 (same session cycle documented; "yesterday's thread" simulated as a **new ordinary chat with no project context** — free route)
+**Date written:** 2026-12-06 · **Fresh-thread check:** 2026-12-06 (same day, a **new ordinary chat with no project context** — free route; not a next-day check)
 
 | Brief | Where the work ran | Where the result is kept now | If I deleted the chat thread… |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 - **Persistence:** only what is written under `step-13-.../work/` lasts. Chat history alone would be lost if the thread were deleted.
 - **Continuity:** none of briefs 1–5 is a standing role yet — each was a **task**. Continuity would need a trigger + files that outlive chats (step 21).
 
-## Fresh-thread check (instruction 4, second half)
+## Fresh-thread check (instruction 4 — fresh thread, no project context)
 
 **New ordinary chat, no project files:** asked `What did we find in the five briefs yesterday?`
 

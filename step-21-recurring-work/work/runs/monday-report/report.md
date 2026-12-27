@@ -29,10 +29,11 @@ Check: 18,028.55 + 17,765.64 + 1,084.06 = 36,878.25 ✓ (recomputed by summing r
 ### By customer (overdue excl. disputed / not-yet-due / disputed)
 
 - Harbourline Hotels Group — overdue **10,211.79** (limit 25,000)
-- Westgate College Catering — overdue **3,978.99**
+- Westgate College Catering — overdue **3,978.99** (not-yet-due also 720.54; total open 4,699.53)
 - Maple Court Care Home — overdue **1,487.44**
-- Fig & Honey Patisserie — includes disputed **1,084.06**; other open ~708.88
-- Riverside Deli — 495.46 open (M-002 confirmed payment earlier; current open rows re-read from file)
+- Brickyard Bistro — **disputed 1,084.06** (INV-4199, on hold; no other open rows)
+- Fig & Honey Patisserie — overdue **708.88** (187.61+521.27) + not-yet-due 607.15 = **1,316.03** total open
+- Riverside Deli — overdue **495.46** + not-yet-due 648.97 = **1,144.43** total open (M-002 was confirmed paid earlier; rows re-read from file)
 - Others ≤ 400 each
 
 ### Needs a person

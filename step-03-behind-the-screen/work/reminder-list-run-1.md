@@ -30,7 +30,7 @@ simulated
 | **7** | Friendly reminder | Friendly reminder email | Credit Controller | INV-4231 | Westgate College Catering | 941.00 |
 | **7** | Friendly reminder | Friendly reminder email | Credit Controller | INV-4234 | Fig & Honey Patisserie | 187.61 |
 
-**Total on this list:** 14,355.71 across 12 invoices.
+**Total on this list:** 14,795.91 across 12 invoices. (Rechecked by summing the 12 rows above: 1,414.76+1,115.12+2,583.78+210.07+2,852.39+129.15+341.14+495.46+1,487.44+3,037.99+941.00+187.61 = 14,795.91.)
 
 ---
 

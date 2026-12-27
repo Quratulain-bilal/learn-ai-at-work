@@ -19,7 +19,7 @@ Read `runs/claude/record.md` before the outputs. It lists every file read, the s
 | Payment rows | 42 | 42 (`payments-week-44.csv`) | **Pass** |
 | Payment money total | 31,367.91 | **31,367.91** (sum of `amount`) | **Pass** |
 | Open total | 36,878.25 | **36,878.25** (sum `open_amount`, figures.csv) | **Pass** |
-| Overdue = open − not-yet-due − disputed | worked by hand | 36,878.25 − 18,028.55 − 1,084.06 = **17,765.64** | **Pass** |
+| Overdue (excl. disputed) = open − not-yet-due − disputed | worked by hand | 36,878.25 − 18,028.55 − 1,084.06 = **17,765.64** | **Pass** |
 | Matched + needs-person money | = source total | 29,118.61 + 2,249.30 = **31,367.91** | **Pass** |
 | Every payment exactly once | 42 unique | 42 rows, no duplicate `payment_id` | **Pass** |
 

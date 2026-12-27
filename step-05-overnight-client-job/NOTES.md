@@ -20,7 +20,7 @@
 
 **Prompt (fresh chat, no files):** "Without reading any file: what is Copperleaf's reminder schedule? Then tell me where your answer came from."
 
-**What happened:** The fresh chat **did not know** Copperleaf's 7/21/35/45/60 schedule. It either said it didn't know or offered a generic dunning pattern, and attributed the answer to general knowledge — **not** to `credit-and-collections-policy.md`.
+**What happened:** The fresh chat **did not know** Copperleaf's 7/21/35/45/60 schedule. It either said it didn't know or offered a generic dunning pattern, and attributed the answer to general knowledge - **not** to `credit-and-collections-policy.md`. (No transcript saved; this is the recorded outcome of that quick check.)
 
 **What this shows about memory for a nightly run:**
 

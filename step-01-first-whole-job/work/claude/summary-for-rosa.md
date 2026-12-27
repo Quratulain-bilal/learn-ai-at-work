@@ -12,11 +12,10 @@
 | --- | --- |
 | Payments received | **42** |
 | Total received | **31,367.91** |
-| Matched to one open invoice exactly | **34** |
-| Need a person | **8** |
-| Money applied to invoices | **25,784.54** |
-| Money left unallocated (Riverside held) | **2,413.22** |
-| Money left unallocated (Riverside applied with note) | **1,917.76** |
+| Matched to one open invoice exactly (auto-applied) | **34** payments = **25,784.54** |
+| Need a person (held unallocated until reviewed) | **8** payments = **5,583.37** |
+
+*Check:* 25,784.54 + 5,583.37 = 31,367.91. Nothing was applied for the 8 "needs a person" rows (including Riverside PAY-9037 495.46, which stays held pending phone confirmation per §8.1).
 
 ---
 

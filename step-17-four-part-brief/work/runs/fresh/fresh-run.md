@@ -3,7 +3,7 @@
 **Prompt (only):**  
 `Run step-17-four-part-brief/work/brief.md, all stages, as of Monday 2 November 2026, stopping where it says. Save results in step-17-four-part-brief/work/runs/fresh/.`
 
-**Setup:** brand-new thread; brief path only; no prior chat history. Free route: project thread with repo files (same as Ben would get with folder access).
+**Setup:** brand-new thread; brief path only; no prior chat history. Free route: project thread with repo files (same as Ben would get with folder access). Comparison recorded after that fresh-thread run; no separate raw output file was saved (this table is the record).
 
 ## Result vs instruction-5 run
 

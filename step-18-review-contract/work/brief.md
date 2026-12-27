@@ -7,7 +7,7 @@
 
 ## Outcome
 
-When the run finishes, three deliverables exist under `step-17-four-part-brief/work/runs/…/` (or this week’s equivalent):
+When the run finishes, three deliverables exist under `step-18-review-contract/work/run/` (or this week’s equivalent):
 
 1. **Payments matched** — every row of `payments-week-44.csv` decided: `matched` or `needs a person`, with reason.  
 2. **Open invoices aged** — figures for open receivables with bands (from approved extract).  

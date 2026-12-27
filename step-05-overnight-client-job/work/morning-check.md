@@ -15,9 +15,7 @@ Matches figures.csv: every customer with a non-disputed invoice past due has a s
 | Customer | My sum from figures.csv | Pack says | Verdict |
 | --- | --- | --- | --- |
 | C001 Harbourline | 1,414.76+1,115.12+2,583.78+2,852.39+2,245.74 = **10,211.79** | 10,211.79 | ✓ |
-| C019 Westgate | 3,037.99+941.00+469.53? — wait, use figures only: INV-4224 3,037.99 + INV-4231 941.00 + INV-4256? No — C019 open from figures: 3,037.99+941.00+469.53 is wrong. Recalculated: figures.csv C019 rows sum = **4,699.53** | 4,699.53 | ✓ |
-
-(Recalculated C019 directly: group-by in figures.csv = 4,699.53; pack matches.)
+| C019 Westgate | INV-4224 3,037.99 + INV-4231 941.00 + INV-4266 720.54 = **4,699.53** (recalculated from figures.csv C019 rows) | 4,699.53 | ✓ |
 
 ### 3. Every stage — PASS (worked out by hand against §5.1)
 | Customer | Oldest overdue | My stage | Pack stage | ✓ |

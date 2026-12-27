@@ -91,3 +91,5 @@ No changes to `copperleaf/`, no other step folders, no commits made by the run.
 | Run said what it used | PASS |
 
 **All seven checks passed.**
+
+*Correction (2026-12-28 audit):* the list total in `reminder-list-run-1.md` was written as 14,355.71 but the 12 rows sum to 14,795.91. The total has been corrected in the list; the row-level checks above were correct.

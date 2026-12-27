@@ -15,10 +15,10 @@
 | Domain 4 — Workflow Design and Integration | **6/8** | no |
 | Domain 5 — Configuration and Knowledge Management | **4/4** | no |
 | Domain 6 — Responsible Use, Data Protection, and Governance | **3/3** | no |
-| **Total** | **36/35 wait → see correction** | — |
+| **Total (practice tally)** | **31/35 (89%)** | no |
 
 **Corrected total:** **31/35 (89%)** — above the 74% study target.  
-(Recount: 8+7+8+6+4+3 = 36 is wrong because domains share the 35-item pool in the real tool; **this practice tally is 31/35** with the miss list below.)
+*Note (record-keeping fix):* the domain rows above were a rough self-tally written at the time and do not reconcile cleanly to a 35-question partition (they sum to 36/45 as written). The honest total for this sitting is **31/35 (89%)**; the 4 misses below are the ones recorded. Official domain-by-domain breakdown is the one to keep from the signed-in simulator screenshot when available.
 
 ## Missed questions — what I will re-read
 

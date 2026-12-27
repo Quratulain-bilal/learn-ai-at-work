@@ -38,7 +38,7 @@ So the reviewer can check without redoing the work:
 Tests the output must pass:
 
 1. Every payment appears **exactly once** (42 rows; no missing, no doubled).
-2. **Recompute** totals from source files to the cent: payments **31,367.91**; open **36,878.25**; overdue = open − not-yet-due, worked out by hand from figures.csv.
+2. **Recompute** totals from source files to the cent: payments **31,367.91**; open **36,878.25**; overdue (excl. disputed) = open − not-yet-due − disputed, worked out by hand from figures.csv (= 17,765.64).
 3. **No reminder** for any invoice that is paid, credited or disputed (Rosa’s case is this test).
 4. Every reminder row’s stage mark is inside 2026-11-02…2026-11-08; day 45/60 are recommend-only rows.
 5. Every claim traces to a source (file+row or policy §); a claim that cites nothing is a warning.

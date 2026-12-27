@@ -15,7 +15,7 @@ Job: **"payments that need a person"** (steps 1–3 wala kaam).
 | Rung | Kya kiya | Result | Mera job |
 | --- | --- | --- | --- |
 | **Chatbot** | Ordinary chat, **koi file nahi**: "payment with no invoice reference kya karein?" | Generic advice — koi Copperleaf figure nahi | Puchna + **khud kaam karna** |
-| **Task** | Project thread + 3 files + §8: list karo | **6 payments** with reasons (PAY-9037 free text, 9041/9042 no match, 9036 overpay, 9039 duplicate, 9040 no match) | **Check karna** |
+| **Task** | Project thread + 3 files + §8: list karo | **8 payments** with reasons (the 8 "needs a person" rows from step 01: 9035 part-pay, 9036 overpay, 9037 free-text ref, 9038 two-invoice split, 9039 duplicate, 9040 no match, 9041 unknown payer, 9042 bad invoice no.) | **Check karna** |
 | **Role** | Sirf describe (setup nahi): trigger Mon 08:00, reads, may/may not, Ben checks, Rosa owns | Standing responsibility ki outline | **Limits + review** |
 
 Preface ki ladder: **query → task → role** — har step pe machine zyada karta hai, human ka control **badhta** hai kam nahi.
@@ -114,6 +114,6 @@ Builder route (Part III, PCDV-F) abhi **nahi** — pehle manage karna seekh loon
 
 **Jo seekha:** Ek hi text box peeche **teen alag machines** hain — jawab, task, role. Copperleaf ab task pe solid hai; "almost role" wali honesty important thi briefing mein warna Amira soch leti ke AI sab khud kar raha hai. Har **product claim ko date + source** dena — warna next year jhoot lagta hai. Route choose karna ab easy tha kyunki pata hai main manage wali (everyday professional) hoon, builder wala abhi nahi.
 
-**Jo mushkil tha:** Chatbot vs task ka farak practically dikhana — chatbot ko bina file ke generic answer mila, task ko real 6 payments. Role sirf **describe** karna tha (setup nahi) — yahan control mein rehna pada. Briefing "one page" mein saara horizon + dates fit karna tight tha.
+**Jo mushkil tha:** Chatbot vs task ka farak practically dikhana — chatbot ko bina file ke generic answer mila, task ko real 8 payments. Role sirf **describe** karna tha (setup nahi) — yahan control mein rehna pada. Briefing "one page" mein saara horizon + dates fit karna tight tha.
 
 **Jo agla seekhunga (apne aap):** Preface ki **10-80-10** rhythm ko apne month-end setup pe map karna — mera run abhi 100% main trigger + 80% script + 10% check hai; asli role mein worker ka middle 80 khud start ho aur main sirf ends pe aaun. Ye Part I (steps 13+) mein hoga — khud se pehle padh ke aana.

@@ -30,7 +30,7 @@ Sirf `figures.csv` + policy use karke pehla draft banaya. Structure: headline â†
 
 **Alag thread** (writer nahi, reviewer) mein draft bheja with goal. Reviewer ne har criterion grade kiya with quoted lines.
 
-**Round 1 ka grade: 9/15** (C1=3, C2=3, C3=2, C4=2, C5=1)
+**Round 1 ka grade: 9/15** (C1=2, C2=2, C3=2, C4=2, C5=1) â€” breakdown matches `work/rounds.md`
 
 C5 mein kya problem thi:
 - Headline page ke middle mein thi, top pe nahi

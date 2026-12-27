@@ -7,7 +7,7 @@
 | --- | --- | --- | --- |
 | PAY-9035 | needs a person | Part payment 50.49 of 100.99 open INV-4247 | §8 |
 | PAY-9036 | needs a person | Overpays INV-4242 by 120.00 | §8 |
-| PAY-9037 | needs a person | No ref; amount = INV-4220 — phone confirm, no guess | §8.1 |
+| PAY-9037 | needs a person | Ref "OCT STATEMENT" (not an invoice no.); amount = INV-4220 — phone confirm, no guess | §8.1 |
 | PAY-9038 | needs a person | One pay → INV-4256 + INV-4197; remittance confirms | §8 |
 | PAY-9039 | needs a person | Duplicate INV-4215 / PAY-9001 | §8 |
 | PAY-9040 | needs a person | INV-4122 already paid | §8 |

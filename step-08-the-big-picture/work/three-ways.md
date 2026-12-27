@@ -34,12 +34,14 @@ A list from the actual files (see table below). Policy §8.1: apply only on exac
 
 | Payment | Payer | Amount | Reference | Reason |
 | --- | --- | --- | --- | --- |
+| PAY-9035 | Little Fern Café | 50.49 | INV-4247 | Part payment (open 100.99) — leftover needs a person (§8.1) |
+| PAY-9036 | Station Square Kiosks | 401.05 | INV-4242 | Overpay vs open amount — leftover needs a person (§8.1) |
 | PAY-9037 | Riverside Deli | 495.46 | OCT STATEMENT | Free-text reference — needs phone confirmation (§8.1) |
+| PAY-9038 | Westgate College Catering | 2,838.61 | INV-4256 | One payment covers two invoices (INV-4256 + INV-4197) — confirm split before applying |
+| PAY-9039 | Sunny Side Diner | 792.45 | INV-4215 | Duplicate of PAY-9001 — invoice already cleared |
+| PAY-9040 | Quarry Lane Café | 152.91 | INV-4122 | No matching open invoice for this payer |
 | PAY-9041 | KESTREL EVENTS LTD | 640.00 | KESTREL 2211 | No open invoice matches payer/reference |
 | PAY-9042 | Little Fern Café | 212.40 | INV-9999 | Invoice number does not exist |
-| PAY-9040 | Quarry Lane Café | 152.91 | INV-4122 | No matching open invoice for this payer |
-| PAY-9036 | Station Square Kiosks | 401.05 | INV-4242 | Overpay vs open amount — leftover needs a person (§8.1) |
-| PAY-9039 | Sunny Side Diner | 792.45 | INV-4215 | Duplicate of PAY-9001 — invoice already cleared |
 
 **Ladder rung:** **Task** (agent era unit = a delegated task). Human briefs; AI executes once; human checks the output.
 

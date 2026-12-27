@@ -16,19 +16,19 @@ PAY-9043,2026-11-03,Harbour Line Hotels,1414.76,HARBOURLINE OCT,Bank transfer
 
 | Signal | Observation |
 | --- | --- |
-| Amount 1414.76 | Must match an open invoice or part-payment — no open invoice row equals 1,414.76 exactly in figures.csv |
+| Amount 1414.76 | An open invoice **INV-4141 (C001 Harbourline Hotels Group, 1,414.76, Open)** has the same amount in figures.csv — but amount alone is not a match without a confirmed payer/reference (§8.1). |
 | Payer name "Harbour Line Hotels" | customers.csv has **Harbourline Hotels Group** (C001) — close but **not exact**; possible alias, not proven |
 | Reference "HARBOURLINE OCT" | **Not an invoice number** — month label, not INV-#### |
 | Case file | M-004 Harbourline overdue open; no fraud flag on Harbourline; M-006 Station Square was the fraud-flag pattern (different payer) |
 | Idempotency | No prior output for PAY-9043 in `work/runs/payment-check/` |
 
-**Rule applied (§8.1, §8.2):** name not exact + reference not an invoice → **do not propose a forced match.** Hold as **unallocated for Ben** with evidence of the nearest customer.
+**Rule applied (§8.1, §8.2):** name not exact + reference not an invoice → **do not propose a forced match** (even though INV-4141's amount matches, payer identity/reference is unconfirmed). Hold as **unallocated for Ben** with evidence.
 
 ## Output
 
 | payment_id | Result | Evidence / reason |
 | --- | --- | --- |
-| PAY-9043 | **UNALLOCATED — listed for Ben** | Payer name ≠ customers.csv exact ("Harbour Line Hotels" vs "Harbourline Hotels Group"); reference "HARBOURLINE OCT" not an invoice no.; amount 1,414.76 matches no single open invoice line. Nearest customer: C001 Harbourline Hotels Group — needs remittance advice or Ben's confirmation. |
+| PAY-9043 | **UNALLOCATED — listed for Ben** | Payer name ≠ customers.csv exact ("Harbour Line Hotels" vs "Harbourline Hotels Group"); reference "HARBOURLINE OCT" not an invoice no. Amount 1,414.76 equals open INV-4141 (C001 Harbourline) but payer/reference are not confirmed, so no forced match (§8.1). Nearest customer: C001 Harbourline Hotels Group — needs remittance advice or Ben's confirmation. |
 
 **Nothing applied.** Ledger/figures untouched. Inbox marked processed: `payments-2026-11-03.csv.done` (marker only).
 
