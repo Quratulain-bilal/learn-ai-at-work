@@ -267,3 +267,4 @@ Do this last, after the review and your defence. Every step ends this way: you, 
 ---
 
 [← Step 23: When the Worker Goes Wrong](../step-23-when-it-goes-wrong/) · [Roadmap](../README.md#roadmap) · [Step 25: Know the Exam →](../step-25-know-the-exam/)
+opencode
