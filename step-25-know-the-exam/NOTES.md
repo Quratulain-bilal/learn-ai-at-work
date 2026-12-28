@@ -4,7 +4,9 @@
 
 - Built `work/readiness.md` from actual Check yourself scores in steps 1-23 NOTES (no invented scores; missing/pending marked).
 - Built `work/practice-in-claude.md` (8 guide tasks, evidence files opened, live/simulated marked honestly).
-- Built `work/words.md` (columns 1-2 from Appendix C; column 3 still to fill in by me).
+- Built `work/words.md` (exam words vs book words, with "Where I did it" filled from real step files).
+- Wrote `work/exam-facts.md` (facts checked against Appendix C).
+- Wrote `work/patterns.md` (5 patterns, each tied to a real bootcamp moment/file).
 - Saved exam result screenshots/names: `work/basic-resit.png`, `work/sitting-1.png`.
 - Recorded both sittings and wrote `work/missed.md` and `work/baseline.md`.
 
@@ -39,16 +41,13 @@ Reason: both fail the readiness-gate floor. D6 is lower and has more misses; D5 
 
 ## Still to finish (honest)
 
-- [ ] `work/exam-facts.md` — not written yet (needs to be done in my own words from Appendix C; AI can check it after).
-- [ ] `work/patterns.md` — not written yet (needs my own bootcamp moments).
-- [ ] `work/words.md` column 3 ("Where I did it") — still blank.
 - [ ] Basic resit domain breakdown — result page not recovered; only total + screenshot.
-- [ ] Sitting 1 missed-question book sections — trap types/numbers recorded, but per-question book-section links not captured from the result page.
-- [ ] Practice questions (end of step) — not done yet.
+- [ ] Sitting 1 missed-question book sections — trap types/numbers recorded, but per-question book-section links need to be copied from the saved result page (signed-in).
+- [ ] Practice questions (end of step) — answer on your own (no AI), then check the key.
 
 ## Hours
 
-About 4 hours so far (setup/readiness/practice-in-claude + two sittings + recording). Exam-facts/patterns/words column 3 still pending.
+About 5 hours (setup/readiness/practice-in-claude + two sittings + recording + exam facts/patterns/words).
 
 ## Reflection
 
