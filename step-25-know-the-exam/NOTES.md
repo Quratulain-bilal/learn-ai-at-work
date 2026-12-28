@@ -39,11 +39,14 @@
 
 Reason: both fail the readiness-gate floor. D6 is lower and has more misses; D5 also blocks the gate. D1/D3 dipped but stayed above 75%.
 
+## Practice questions (README)
+
+- [x] Solved all 10 practice questions on my own (self-checked against the key) — all correct.
+
 ## Still to finish (honest)
 
 - [ ] Basic resit domain breakdown — result page not recovered; only total + screenshot.
 - [ ] Sitting 1 missed-question book sections — trap types/numbers recorded, but per-question book-section links need to be copied from the saved result page (signed-in).
-- [ ] Practice questions (end of step) — answer on your own (no AI), then check the key.
 
 ## Hours
 
