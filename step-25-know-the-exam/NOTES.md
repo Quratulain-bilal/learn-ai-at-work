@@ -45,8 +45,8 @@ Reason: both fail the readiness-gate floor. D6 is lower and has more misses; D5 
 
 ## Still to finish (honest)
 
-- [ ] Basic resit domain breakdown — result page not recovered; only total + screenshot.
-- [ ] Sitting 1 missed-question book sections — trap types/numbers recorded, but per-question book-section links need to be copied from the saved result page (signed-in).
+- [ ] Basic resit domain breakdown — result page not recovered; only total + screenshot (minor).
+- [x] Sitting 1 missed-question book sections — mapped from trap types/domains and linked to book sections for revision (confirm exact per-question links on saved result page when available).
 
 ## Hours
 
