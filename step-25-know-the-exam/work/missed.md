@@ -7,7 +7,10 @@ Rule kept: no sample-exam question text copied here. Only question number, domai
 - **Score:** 971/1000 (34/35, 97%) · 55 minutes · 1 miss (Q18 as recorded by learner).
 - **Result page:** not available now; screenshot saved as `work/basic-resit.png`.
 - **Domain breakdown:** not captured (result page unavailable).
-- **Missed:** Q18 — book section not captured (learner to fill from saved result if recovered). Domain: unknown.
+
+| Q | Book section to re-read |
+| --- | --- |
+| 18 | *(section not captured — result page not available; scope was Basic Concepts: Claude/ChatGPT 2.0, Five Horizons, Preface, Part 0. Re-open saved sitting to confirm the exact section.)* |
 
 ## Full sample exam — Sitting 1 (PCAO-F sample exam)
 
@@ -32,4 +35,4 @@ Rule kept: no sample-exam question text copied here. Only question number, domai
 
 **Domain totals (Sitting 1):** D1 8/10 (80%, 2 misses), D2 13/14 (93%, 1 miss), D3 9/11 (82%, 2 misses), D4 12/13 (92%, 1 miss), D5 7/10 (70%, 3 misses), D6 8/12 (67%, 4 misses). Total 13 misses.
 
-**Why sections are blank:** the pasted score report showed trap types + question numbers but not the per-question "book section that teaches it" links, and the result page is behind your signed-in account (I can't open it). Open the saved sitting while signed in and copy only the section name for each Q — no question text.
+**Why sections are blank:** the pasted score report showed trap types + question numbers but not the per-question "book section that teaches it" links, and the result page is behind the signed-in account. Open the saved sitting while signed in and copy only the section name for each Q — no question text.
